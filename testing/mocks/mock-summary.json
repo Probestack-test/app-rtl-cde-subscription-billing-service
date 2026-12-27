@@ -1,0 +1,7 @@
+{
+  "artifactId" : "subscription-billing-service",
+  "status" : "NO_MOCKS_FOUND",
+  "message" : "No mock services found for microserviceId",
+  "endpointCount" : 0,
+  "generatedAt" : "2026-12-27T17:15:50.174432715Z"
+}
